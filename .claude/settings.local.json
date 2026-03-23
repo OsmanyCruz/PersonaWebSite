@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest:*)",
+      "Bash(printf:*)",
+      "Bash(powershell -Command \"Remove-Item -Path ''cv-personal'' -Recurse -Force\")",
+      "Bash(npm run build:*)",
+      "Bash(powershell -Command:*)",
+      "Bash(npm run dev:*)",
+      "Bash(curl:*)"
+    ]
+  }
+}
